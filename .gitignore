@@ -1,0 +1,19 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Raw and generated dataset files (large; obtain/recreate separately)
+/data/raw/
+/data/processed/
+
+# Generated audio and model outputs
+/results/*.wav
+/results/*predictions*.csv
+
+# Local OS/editor files
+.DS_Store
+.vscode/
